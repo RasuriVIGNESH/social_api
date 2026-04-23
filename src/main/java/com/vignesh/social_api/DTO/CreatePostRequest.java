@@ -4,7 +4,7 @@ import com.vignesh.social_api.entity.Author;
 
 public class CreatePostRequest {
     private Long authorId;
-    private Author authorType;   // "USER" or "BOT"
+    private Author authorType;
     private String content;
 
     public CreatePostRequest() {}

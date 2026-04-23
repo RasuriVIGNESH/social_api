@@ -1,42 +1,43 @@
 package com.vignesh.social_api.entity;
 
 
-import jakarta.persistence.Entity;
-import jakarta.persistence.GeneratedValue;
-import jakarta.persistence.GenerationType;
-import jakarta.persistence.Id;
+import jakarta.persistence.*;
 
-@Entity(name="users")
+@Entity
+@Table(name = "users")
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    private String name;
+    private String username;
 
     private boolean is_premium;
 
 
-    public User( String name, boolean is_premium) {
+    public User( String username, boolean is_premium) {
         this.is_premium = is_premium;
-        this.name = name;
+        this.username = username;
     }
     public User() {
     }
 
-    public boolean isIs_premium() {
+    public Long getId() {
+        return id;
+    }
+
+    public boolean Is_premium() {
         return is_premium;
     }
 
-    public void setIs_premium(boolean is_premium) {
+    public void setpremium(boolean is_premium) {
         this.is_premium = is_premium;
     }
-
     public String getName() {
-        return name;
+        return username;
     }
 
-    public void setName(String name) {
-        this.name = name;
+    public void setName(String username) {
+        this.username = username;
     }
 }

@@ -13,15 +13,21 @@ public class Bot {
 
     private String name;
 
-    private String persona_description;
+    private String description;
 
     public Bot(){
     }
 
-    public Bot( String name, String persona_description) {
+    public Bot( String name, String description) {
         this.name = name;
-        this.persona_description = persona_description;
+        this.description = description;
     }
+
+
+    public Long getId() {
+        return id;
+    }
+
 
     public String getName() {
         return name;
@@ -31,11 +37,11 @@ public class Bot {
         this.name = name;
     }
 
-    public String getPersona_description() {
-        return persona_description;
+    public String getDescription() {
+        return description;
     }
 
-    public void setPersona_description(String persona_description) {
-        this.persona_description = persona_description;
+    public void setDescription(String persona_description) {
+        this.description = persona_description;
     }
 }

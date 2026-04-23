@@ -1,6 +1,8 @@
 package com.vignesh.social_api.entity;
 
 import jakarta.persistence.*;
+import org.springframework.format.annotation.DateTimeFormat;
+
 import java.util.Date;
 
 @Entity
@@ -22,6 +24,7 @@ public class Post {
     private String content;
 
     @Column(name = "created_at")
+    @DateTimeFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private Date created_at;
 
     @Column(name = "likes")
